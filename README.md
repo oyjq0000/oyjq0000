@@ -14,6 +14,11 @@ Independent developer building practical web products, AI tools, automation syst
 | [Sandustry](https://sandustry.top/) | Guides, mechanics, and reference content for Sandustry. |
 | [CutoutUp](https://cutoutup.com/) | AI video background removal — people cutouts with transparent WebM export, green screen, and GIF cutouts; processed locally in your browser. |
 
+## Chrome extensions
+
+- **[FrameScraper](https://chromewebstore.google.com/detail/framescraper/hncecbnljjhhmojhialbjdgfncncokll)** — Local-first web data and table extraction with iframe, pagination, and dynamic-list support; export CSV, TSV, JSON, or Excel.
+- **[Binary Translator](https://chromewebstore.google.com/detail/binary-translator/igdecceockbcnigpmfccldjipnpilidp)** — Convert Binary, Text, Hex, Decimal, Octal, Base64, and URL encoding directly in your browser.
+
 ## Featured: ChinaTimeWidget
 
 [ChinaTimeWidget](https://github.com/oyjq0000/ChinaTimeWidget) replaces the Windows taskbar clock with China Standard Time (UTC+8) and adds a Chinese lunar calendar flyout: lunar dates, solar terms, festivals, ganzhi, statutory holidays with auto-updated tiaoxiu (holiday-cn), agendas with reminders, a recent-agenda view, dark mode, accent colors, and a year/month picker — single-file C# WinForms, zero third-party dependencies (MIT).
