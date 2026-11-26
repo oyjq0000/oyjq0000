@@ -38,6 +38,7 @@ Independent developer building practical web products, AI tools, automation syst
 
 ## Open source
 
+- [MouseShot](https://github.com/oyjq0000/MouseShot) — offline macOS screenshots for remote desktop sessions, with a floating capture button, annotations, and PNG export (MIT).
 - [ChinaTimeWidget](https://github.com/oyjq0000/ChinaTimeWidget) — taskbar China-time clock + lunar calendar flyout for Windows (MIT)
 - [BinaryCodeTranslator](https://github.com/oyjq0000/BinaryCodeTranslator) — converter tools powering binary-code-translator.com
 - [TimeQuad](https://github.com/oyjq0000/TimeQuad) — quadrant-based task management with Pomodoro focus sessions
