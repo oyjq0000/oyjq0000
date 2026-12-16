@@ -1,63 +1,68 @@
-# Hi, I'm Quan
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Quan — Independent Developer. Useful software, thoughtfully built.">
+  </picture>
+</p>
 
-Independent developer building practical web products, AI tools, automation systems, and content-driven websites.
+<p align="center">
+  <a href="#selected-work"><strong>Selected work</strong></a> ·
+  <a href="https://www.runningbai.cn/">Writing</a> ·
+  <a href="https://github.com/oyjq0000?tab=repositories">All repositories</a>
+</p>
+
+<br>
 
 ## Selected work
 
-| Project | What it is |
+| Product | What it does |
 | --- | --- |
-| [Binary Code Translator](https://binary-code-translator.com/) | Binary, text, Base64, number-base, and encoding tools. |
-| [QuestHub](https://questhub.uk/) | Hand-picked browser games you can play instantly, with source and license transparency. |
-| [RunningBai](https://www.runningbai.cn/) | My technical blog about development, infrastructure, AI coding, and building products. |
-| [OpenClaw Nav](https://openclawnav.com/) | Guides, deployment references, comparisons, and resources around OpenClaw. |
-| [Warhounds](https://warhounds.org/) | A focused game guide and reference site. |
-| [Sandustry](https://sandustry.top/) | Guides, mechanics, and reference content for Sandustry. |
-| [CutoutUp](https://cutoutup.com/) | AI video background removal — people cutouts with transparent WebM export, green screen, and GIF cutouts; processed locally in your browser. |
+| **[Tickumo · 刻豆](https://github.com/oyjq0000/Tickumo)**<br><img src="https://img.shields.io/badge/WINDOWS%20%C2%B7%20C%23-6F8F7B?style=flat-square" alt="Windows · C#"> | A Windows taskbar clock with a Chinese lunar calendar, reminders, and Feishu sync. |
+| **[FrameScraper](https://chromewebstore.google.com/detail/framescraper/hncecbnljjhhmojhialbjdgfncncokll)**<br><img src="https://img.shields.io/badge/CHROME%20%C2%B7%20TS-8194A6?style=flat-square" alt="Chrome · TypeScript"> | Local-first extraction of tables, iframes, paginated pages, and dynamic lists. |
+| **[CutoutUp](https://cutoutup.com/)**<br><img src="https://img.shields.io/badge/BROWSER%20%C2%B7%20AI-C97555?style=flat-square" alt="Browser · AI"> | In-browser video background removal with transparent WebM, green-screen, and GIF export. |
+| **[MouseShot](https://github.com/oyjq0000/MouseShot)**<br><img src="https://img.shields.io/badge/MACOS%20%C2%B7%20SWIFT-A88B68?style=flat-square" alt="macOS · Swift"> | Native screenshots for remote desktops, with region capture, annotations, and PNG export. |
 
-## Chrome extensions
+<br>
 
-- **[FrameScraper](https://chromewebstore.google.com/detail/framescraper/hncecbnljjhhmojhialbjdgfncncokll)** — Local-first web data and table extraction with iframe, pagination, and dynamic-list support; export CSV, TSV, JSON, or Excel.
-- **[Binary Translator](https://chromewebstore.google.com/detail/binary-translator/igdecceockbcnigpmfccldjipnpilidp)** — Convert Binary, Text, Hex, Decimal, Octal, Base64, and URL encoding directly in your browser.
+## A closer look at Tickumo
 
-## Featured: 刻豆 · Tickumo
+<img src="assets/tickumo-mark.svg" width="64" align="right" alt="Tickumo logo">
 
-<img src="assets/tickumo-mark.svg" width="72" align="right" alt="刻豆">
+**小小一颗，记着每一刻。**
 
-**小小一颗，记着每一刻。** — Tickumo (刻豆) replaces the Windows taskbar clock with China Standard Time (UTC+8) and opens a Chinese lunar calendar flyout on click: 农历、节气、黄历、法定假日休班角标、日程与到点提醒，飞书多端同步，以及给本地 AI 用的 MCP 接口。主时区可指定城市，也可勾选「跟随系统」——运行中改系统时区会自动跟上。单文件 C# / WinForms，零第三方依赖，**不修改系统时区**，退出即恢复。
+A focused Windows clock and calendar built with C# / WinForms.
+
+- China Standard Time without changing the system timezone
+- Lunar calendar, solar terms, holidays, reminders, and Feishu sync
+- Single-file application with zero third-party dependencies
+
+**[Website](https://oyjq0000.github.io/Tickumo/)** · **[Download](https://github.com/oyjq0000/Tickumo/releases/latest)** · **[Source](https://github.com/oyjq0000/Tickumo)**
 
 <p align="center">
-  <img src="assets/day-detail.png" width="560" alt="Tickumo calendar flyout with the day-detail card: lunar dates, almanac, agenda and holiday badges">
+  <img src="assets/day-detail.png" width="720" alt="Tickumo calendar with lunar dates, almanac, agenda, and holiday badges">
 </p>
 
-| | | |
-| :---: | :---: | :---: |
-| <img src="assets/panel-light.png" width="200" alt="calendar flyout, light theme"> | <img src="assets/panel-dark.png" width="200" alt="calendar flyout, dark theme"> | <img src="assets/feishu-sync.png" width="240" alt="Feishu sync status card"> |
-| calendar flyout | dark mode (follows the system) | Feishu sync: connected, auto-syncing |
+<br>
 
-| | |
-| :---: | :---: |
-| <img src="assets/settings.png" width="320" alt="settings window, clock tab"> | <img src="assets/clock.png" width="230" alt="taskbar clock"> |
-| settings — the main timezone can follow the system | the taskbar clock |
+## More open source
 
-**[官网 oyjq0000.github.io/Tickumo](https://oyjq0000.github.io/Tickumo/)** · **[下载 v1.4.1](https://github.com/oyjq0000/Tickumo/releases/latest)** · **[源码与文档](https://github.com/oyjq0000/Tickumo)**
+- **[TimeQuad](https://github.com/oyjq0000/TimeQuad)** — Eisenhower-matrix task management with Pomodoro focus sessions.
+- **[AnvilWiki](https://github.com/oyjq0000/AnvilWiki)** — Static-first game wiki starter built with Astro and Cloudflare Pages.
+- **[AstroPublishKit](https://github.com/oyjq0000/AstroPublishKit)** — Astro publishing starter with MDX, Pagefind, SEO, and quality checks.
+- **[BinaryCodeTranslator](https://github.com/oyjq0000/BinaryCodeTranslator)** — Binary, text, Base64, and number-base conversion tools.
 
-## What I build
+I also build niche content and reference websites, including [QuestHub](https://questhub.uk/), [OpenClaw Nav](https://openclawnav.com/), [Warhounds](https://warhounds.org/), and [Sandustry](https://sandustry.top/).
 
-- AI-assisted development and content workflows
-- Browser automation and local agent tooling
-- Data collection, monitoring, and research pipelines
-- SEO, localization, and content-quality automation
-- Static-first websites and developer tools
+<br>
 
-## Open source
+## Tools I use
 
-- [MouseShot](https://github.com/oyjq0000/MouseShot) — offline macOS screenshots for remote desktop sessions, with a floating capture button, annotations, and PNG export (MIT).
-- [刻豆 · Tickumo](https://github.com/oyjq0000/Tickumo) — Windows taskbar clock + lunar calendar flyout, with Feishu sync and an MCP bridge for local AI (MIT).
-- [BinaryCodeTranslator](https://github.com/oyjq0000/BinaryCodeTranslator) — converter tools powering binary-code-translator.com
-- [TimeQuad](https://github.com/oyjq0000/TimeQuad) — quadrant-based task management with Pomodoro focus sessions
+`TypeScript` · `Python` · `C#` · `Astro` · `Next.js` · `FastAPI` · `Cloudflare` · `Docker`
 
-Some production repositories are private while the products themselves are public.
+---
 
-## Stack
-
-Python · TypeScript · C# · WinForms · Astro · Next.js · FastAPI · Cloudflare · Docker · GitHub Actions
+<p align="center">
+  <strong>Build useful things. Keep them simple.</strong><br>
+  <a href="https://www.runningbai.cn/">Read my blog</a> · <a href="https://github.com/oyjq0000?tab=repositories">Explore all repositories</a>
+</p>

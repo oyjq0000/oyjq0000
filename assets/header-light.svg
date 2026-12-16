@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Quan — Independent Developer</title>
+  <desc id="desc">Warm ivory banner with forest green typography and terracotta accents.</desc>
+  <rect width="1200" height="300" fill="#F5F1E8"/>
+  <circle cx="1115" cy="-15" r="155" fill="#E8DCCB" opacity="0.55"/>
+  <circle cx="1000" cy="140" r="88" fill="none" stroke="#789485" stroke-width="22"/>
+  <rect x="1060" y="194" width="70" height="24" rx="12" fill="#C97555" transform="rotate(45 1060 194)"/>
+  <circle cx="875" cy="72" r="15" fill="#C97555"/>
+  <rect x="850" y="222" width="58" height="12" rx="6" fill="#8194A6"/>
+  <text x="64" y="55" fill="#6B7D73" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2.4">INDEPENDENT DEVELOPER</text>
+  <text x="58" y="157" fill="#203D35" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-4">Quan</text>
+  <text x="64" y="205" fill="#314D45" font-family="Arial, Helvetica, sans-serif" font-size="25">Useful software, thoughtfully built.</text>
+  <text x="64" y="244" fill="#746F65" font-family="Consolas, 'Courier New', monospace" font-size="15">Windows tools  /  Browser extensions  /  AI workflows</text>
+  <line x1="64" y1="278" x2="1136" y2="278" stroke="#D7D0C2" stroke-width="1"/>
+  <line x1="64" y1="278" x2="214" y2="278" stroke="#C97555" stroke-width="4"/>
+</svg>
