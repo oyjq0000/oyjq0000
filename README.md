@@ -3,6 +3,8 @@
   <img src="assets/header-light.svg" width="100%" alt="Hi, I’m Quan. I’m an independent developer building desktop apps and local-first web tools.">
 </picture>
 
+I’m an indie developer building privacy-first desktop apps and browser tools. I created Tickumo, CutoutUp and OCRMind. I write about the work behind them at [RunningBai](https://www.runningbai.cn/).
+
 ## [Tickumo · 刻豆](https://github.com/oyjq0000/Tickumo)
 
 I wanted to see Beijing time on my taskbar without changing my computer’s time zone. Then I ran into a harder question. When it’s Sunday in Los Angeles and already Monday in Beijing, which day is “tomorrow”?
@@ -27,13 +29,16 @@ These three tools process your files on your device. You can try each one with a
 | [OCRMind](https://ocrmind.com/) | Paste a screenshot or drop in a batch of scans to get editable text. |
 | [PhotoCraftTools](https://photocrafttools.com/) | Preview a PSD, check which fonts it uses, and export a PNG. |
 
-## More projects
+## More tools
 
-- **[MouseShot](https://github.com/oyjq0000/MouseShot)** · Capture and annotate a screenshot with just the mouse when you’re controlling a Mac remotely. [Download for Mac](https://github.com/oyjq0000/MouseShot/releases/latest)
-- **[FrameScraper](https://chromewebstore.google.com/detail/framescraper/hncecbnljjhhmojhialbjdgfncncokll)** · Export tables across iframes and multiple pages to CSV, JSON, or Excel from Chrome.
-
-I also run [QuestHub](https://questhub.uk/) and [OpenClawNav](https://openclawnav.com/), and write game guides for [Warhounds](https://warhounds.org/) and [Sandustry](https://sandustry.top/).
+- **[MouseShot](https://github.com/oyjq0000/MouseShot)** · Take and annotate screenshots on a remote Mac using only your mouse. [Download for Mac](https://github.com/oyjq0000/MouseShot/releases/latest)
+- **[FrameScraper](https://chromewebstore.google.com/detail/framescraper/hncecbnljjhhmojhialbjdgfncncokll)** · Export tables from embedded frames and paginated lists to CSV, JSON, or Excel in Chrome.
 
 ## [阿白的技术笔记](https://www.runningbai.cn/)
 
 I write in Chinese about building and running these projects, from [self-hosting Umami behind Cloudflare](https://www.runningbai.cn/devops/self-hosted-umami-cloudflare-mcp) to the way I use AI coding tools.
+
+### Other sites I maintain
+
+- **Games** · Play browser games on [QuestHub](https://questhub.uk/) or browse my guides for [Warhounds](https://warhounds.org/) and [Sandustry](https://sandustry.top/).
+- **AI tools** · [OpenClawNav](https://openclawnav.com/) collects setup guides and troubleshooting notes in Chinese.
