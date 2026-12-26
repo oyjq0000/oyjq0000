@@ -7,10 +7,10 @@
   <rect x="1060" y="194" width="70" height="24" rx="12" fill="#C97555" transform="rotate(45 1060 194)"/>
   <circle cx="875" cy="72" r="15" fill="#C97555"/>
   <rect x="850" y="222" width="58" height="12" rx="6" fill="#8194A6"/>
-  <text x="64" y="55" fill="#6B7D73" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2.4">INDEPENDENT DEVELOPER</text>
-  <text x="58" y="157" fill="#203D35" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-4">Quan</text>
-  <text x="64" y="205" fill="#314D45" font-family="Arial, Helvetica, sans-serif" font-size="25">Useful software, thoughtfully built.</text>
-  <text x="64" y="244" fill="#746F65" font-family="Consolas, 'Courier New', monospace" font-size="15">Windows tools  /  Browser extensions  /  AI workflows</text>
+  <text x="64" y="55" fill="#6B7D73" font-family="Consolas, 'Courier New', monospace" font-size="20" letter-spacing="2.4">INDEPENDENT DEVELOPER</text>
+  <text x="58" y="157" fill="#203D35" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-4">Hi, I’m Quan.</text>
+  <text x="64" y="205" fill="#314D45" font-family="Arial, Helvetica, sans-serif" font-size="31">I build desktop apps and local-first web tools.</text>
+  <text x="64" y="244" fill="#746F65" font-family="Consolas, 'Courier New', monospace" font-size="20">Windows   /   macOS   /   Web</text>
   <line x1="64" y1="278" x2="1136" y2="278" stroke="#D7D0C2" stroke-width="1"/>
   <line x1="64" y1="278" x2="214" y2="278" stroke="#C97555" stroke-width="4"/>
 </svg>
