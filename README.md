@@ -31,10 +31,8 @@ These three tools process your files on your device. You can try each one with a
 
 - **[MouseShot](https://github.com/oyjq0000/MouseShot)** · Capture and annotate a screenshot with just the mouse when you’re controlling a Mac remotely. [Download for Mac](https://github.com/oyjq0000/MouseShot/releases/latest)
 - **[FrameScraper](https://chromewebstore.google.com/detail/framescraper/hncecbnljjhhmojhialbjdgfncncokll)** · Export tables across iframes and multiple pages to CSV, JSON, or Excel from Chrome.
-- **[TimeQuad](https://github.com/oyjq0000/TimeQuad)** · Sort tasks by urgency and importance, then start a Pomodoro timer on one of them.
-- **[AstroPublishKit](https://github.com/oyjq0000/AstroPublishKit)** · Publish a searchable static site from Markdown and MDX with Astro.
 
-I also run [Binary Code Translator](https://binary-code-translator.com/), [QuestHub](https://questhub.uk/), and [OpenClawNav](https://openclawnav.com/). My game guides cover [Warhounds](https://warhounds.org/) and [Sandustry](https://sandustry.top/).
+I also run [QuestHub](https://questhub.uk/) and [OpenClawNav](https://openclawnav.com/), and write game guides for [Warhounds](https://warhounds.org/) and [Sandustry](https://sandustry.top/).
 
 ## [阿白的技术笔记](https://www.runningbai.cn/)
 
